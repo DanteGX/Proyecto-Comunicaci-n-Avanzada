@@ -1,0 +1,28 @@
+COMANDOS PARA SUBIR EL PROYECTO A GITHUB
+
+1. Entrar a la carpeta del proyecto:
+   cd Dantes_Cocktails_PICE_GitHub
+
+2. Inicializar Git:
+   git init
+
+3. Agregar archivos:
+   git add .
+
+4. Crear el primer commit:
+   git commit -m "Proyecto final PICE - Dantes Cocktails"
+
+5. Crear un repositorio VACIO en GitHub, por ejemplo:
+   dantes-cocktails-pice
+
+6. Asociar el repositorio remoto:
+   git branch -M main
+   git remote add origin https://github.com/USUARIO/dantes-cocktails-pice.git
+
+7. Subir el proyecto:
+   git push -u origin main
+
+IMPORTANTE:
+- No subir portal/config.php.
+- No subir docker/.env.
+- Esos archivos contienen credenciales locales y ya están excluidos en .gitignore.
